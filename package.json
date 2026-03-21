@@ -1,11 +1,15 @@
 {
   "name": "learn-new-language",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Learn New Language - Spaced Repetition Flashcard Backend",
+  "main": "app.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node app.js",
+    "backup": "node backup.js",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "keywords": [],
   "author": "",

@@ -4,7 +4,7 @@ const cors = require('cors');
 const { Client } = require('pg');
 
 const app = express();
-const PORT = 3000;
+const port = process.env.PORT || 3000;
 
 // PostgreSQL Connection
 const db = new Client({
@@ -179,6 +179,6 @@ app.post('/api/data', async (req, res) => {
     }
 });
 
-app.listen(PORT, () => {
-    console.log(`Server is running at http://localhost:${PORT}`);
+app.listen(port, () => {
+    console.log(`App is listening on port ${port}`);
 });
